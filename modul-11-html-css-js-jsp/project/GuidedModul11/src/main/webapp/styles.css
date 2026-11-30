@@ -1,0 +1,55 @@
+p.center {
+    text-align: center;
+    color: red;
+}
+
+#para1 {
+    text-align: center;
+    color: #2F3CDF;
+}
+
+p.example {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    color: darkblue;
+    font-style: italic;
+    font-weight: bold;
+}
+
+ul.listsatu {
+    background-color: tomato;
+    margin: 10px 5px 10px 5px;
+    list-style-type: lower-alpha;
+    list-style-position: inside;
+}
+
+ol.listdua {
+    background-color: lightblue;
+    list-style-type: lower-roman;
+    padding: 5px 5px 15px 15px;
+    list-style-position: inside;
+}
+
+h1.align-center {
+    text-align: center;
+}
+
+h2.align-left {
+    text-align: left;
+}
+
+h3.align-right {
+    text-align: right;
+}
+
+.section1 {
+    background-color: lightgrey;
+    padding: 10px 5px 10px 5px;
+}
+
+.mark {
+    background-color: tomato;
+    font-style: italic;
+    font-weight: bold;
+    padding: 10px 10px 10px 10px;
+}

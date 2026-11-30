@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.6;
+    color: #222222;
+}
+
+/* 1. Judul utama rata tengah */
+h1 {
+    text-align: center;
+    color: #1a365d;
+}
+
+/* 2. Tabel rapi: header berlatar berbeda & tiap sel memiliki ruang (padding) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th, td {
+    border: 1px solid #cbd5e1;
+    padding: 10px 14px;
+    text-align: center;
+}
+
+th {
+    background-color: #1e40af;
+    color: #ffffff;
+}
+
+/* 3. Baris model terbaik disorot hijau muda & tebal dengan ID selector (sasar 1 elemen saja) */
+#model-terbaik {
+    background-color: #d1fae5;
+    font-weight: bold;
+}
+
+/* 4. Kata "terbaik" pada kesimpulan berlatar kuning & miring tanpa memecah baris */
+.highlight {
+    background-color: #fef08a;
+    font-style: italic;
+    padding: 2px 4px;
+}
+
+/* Kotak ringkasan hasil JavaScript */
+.hasil-js {
+    background-color: #eff6ff;
+    border-left: 4px solid #2563eb;
+    padding: 10px 15px;
+    margin: 16px 0;
+    font-weight: bold;
+}
+
+/* 5. Form di dalam kotak abu-abu muda dengan ruang di dalam & jarak ke elemen lain */
+.form-container {
+    background-color: #f3f4f6;
+    padding: 20px;
+    margin-top: 24px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    max-width: 480px;
+}
+
+.form-container h3 {
+    margin-top: 0;
+}
+
+.form-group {
+    margin-bottom: 14px;
+}
+
+.form-group > label,
+.form-group legend {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+select {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #9ca3af;
+    border-radius: 4px;
+}
+
+.form-actions button {
+    padding: 8px 16px;
+    margin-right: 8px;
+    cursor: pointer;
+}
